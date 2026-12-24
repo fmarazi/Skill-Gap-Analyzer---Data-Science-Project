@@ -1,0 +1,94 @@
+{
+  "Python": [],
+  "SQL": [
+    "PostgreSQL",
+    "MySQL",
+    "T-SQL"
+  ],
+  "Power BI": [
+    "PowerBI"
+  ],
+  "Power Apps": [
+    "PowerApps"
+  ],
+  "Power Automate": [],
+  "SharePoint": [],
+  "Excel": [],
+  "KoboToolbox": [
+    "Kobo",
+    "ODK",
+    "XLSForm"
+  ],
+  "DHIS2": [],
+  "RapidPro": [],
+  "GIS": [
+    "QGIS",
+    "ArcGIS",
+    "SIG"
+  ],
+  "Machine learning": [
+    "apprentissage automatique",
+    "scikit-learn"
+  ],
+  "Data analysis": [
+    "analyse de données",
+    "data analytics"
+  ],
+  "API integration": [
+    "REST API",
+    "REST APIs",
+    "API REST",
+    "APIs"
+  ],
+  "Cloud": [
+    "Azure",
+    "AWS",
+    "GCP"
+  ],
+  "Cybersecurity": [
+    "cybersécurité",
+    "information security",
+    "ISO 27001"
+  ],
+  "Networking": [
+    "LAN",
+    "WAN",
+    "VPN",
+    "réseaux"
+  ],
+  "ITIL": [
+    "IT service management",
+    "ITSM"
+  ],
+  "Project management": [
+    "gestion de projet",
+    "PMP",
+    "PRINCE2"
+  ],
+  "Agile": [
+    "Scrum",
+    "Kanban"
+  ],
+  "Business continuity": [
+    "BCP",
+    "disaster recovery",
+    "continuité des activités"
+  ],
+  "Monitoring and evaluation": [
+    "M&E",
+    "suivi-évaluation"
+  ],
+  "Stakeholder management": [
+    "stakeholder engagement"
+  ],
+  "Git": [
+    "GitHub",
+    "GitLab"
+  ],
+  "Docker": [
+    "Kubernetes"
+  ],
+  "R": [
+    "RStudio"
+  ]
+}
